@@ -1,0 +1,579 @@
+{
+  "cobertura": {
+    "primeiro_concurso": 1,
+    "data_primeiro_concurso": "2003-09-29",
+    "ultimo_concurso": 3843,
+    "data_ultimo_concurso": "2026-12-01",
+    "concursos_analisados": 3843
+  },
+  "frequencia_dezenas": [
+    {
+      "dezena": 1,
+      "ocorrencias": 2327,
+      "proporcao_dos_concursos": 0.60551652,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 2,
+      "ocorrencias": 2294,
+      "proporcao_dos_concursos": 0.59692948,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 3,
+      "ocorrencias": 2320,
+      "proporcao_dos_concursos": 0.60369503,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 4,
+      "ocorrencias": 2323,
+      "proporcao_dos_concursos": 0.60447567,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 5,
+      "ocorrencias": 2318,
+      "proporcao_dos_concursos": 0.6031746,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 6,
+      "ocorrencias": 2261,
+      "proporcao_dos_concursos": 0.58834244,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 7,
+      "ocorrencias": 2269,
+      "proporcao_dos_concursos": 0.59042415,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 8,
+      "ocorrencias": 2229,
+      "proporcao_dos_concursos": 0.58001561,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 9,
+      "ocorrencias": 2292,
+      "proporcao_dos_concursos": 0.59640906,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 10,
+      "ocorrencias": 2383,
+      "proporcao_dos_concursos": 0.62008847,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 11,
+      "ocorrencias": 2363,
+      "proporcao_dos_concursos": 0.61488421,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 12,
+      "ocorrencias": 2312,
+      "proporcao_dos_concursos": 0.60161332,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 13,
+      "ocorrencias": 2344,
+      "proporcao_dos_concursos": 0.60994015,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 14,
+      "ocorrencias": 2321,
+      "proporcao_dos_concursos": 0.60395524,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 15,
+      "ocorrencias": 2304,
+      "proporcao_dos_concursos": 0.59953162,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 16,
+      "ocorrencias": 2201,
+      "proporcao_dos_concursos": 0.57272964,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 17,
+      "ocorrencias": 2257,
+      "proporcao_dos_concursos": 0.58730159,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 18,
+      "ocorrencias": 2283,
+      "proporcao_dos_concursos": 0.59406714,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 19,
+      "ocorrencias": 2290,
+      "proporcao_dos_concursos": 0.59588863,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 20,
+      "ocorrencias": 2394,
+      "proporcao_dos_concursos": 0.62295082,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 21,
+      "ocorrencias": 2284,
+      "proporcao_dos_concursos": 0.59432735,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 22,
+      "ocorrencias": 2291,
+      "proporcao_dos_concursos": 0.59614884,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 23,
+      "ocorrencias": 2260,
+      "proporcao_dos_concursos": 0.58808223,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 24,
+      "ocorrencias": 2338,
+      "proporcao_dos_concursos": 0.60837887,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    },
+    {
+      "dezena": 25,
+      "ocorrencias": 2387,
+      "proporcao_dos_concursos": 0.62112933,
+      "esperado_sob_sorteio_uniforme": 2305.8
+    }
+  ],
+  "paridade": {
+    "distribuicao_pares_impares": [
+      {
+        "pares": 0,
+        "impares": 15,
+        "concursos": 0
+      },
+      {
+        "pares": 1,
+        "impares": 14,
+        "concursos": 0
+      },
+      {
+        "pares": 2,
+        "impares": 13,
+        "concursos": 0
+      },
+      {
+        "pares": 3,
+        "impares": 12,
+        "concursos": 3
+      },
+      {
+        "pares": 4,
+        "impares": 11,
+        "concursos": 39
+      },
+      {
+        "pares": 5,
+        "impares": 10,
+        "concursos": 278
+      },
+      {
+        "pares": 6,
+        "impares": 9,
+        "concursos": 795
+      },
+      {
+        "pares": 7,
+        "impares": 8,
+        "concursos": 1200
+      },
+      {
+        "pares": 8,
+        "impares": 7,
+        "concursos": 975
+      },
+      {
+        "pares": 9,
+        "impares": 6,
+        "concursos": 437
+      },
+      {
+        "pares": 10,
+        "impares": 5,
+        "concursos": 104
+      },
+      {
+        "pares": 11,
+        "impares": 4,
+        "concursos": 12
+      },
+      {
+        "pares": 12,
+        "impares": 3,
+        "concursos": 0
+      },
+      {
+        "pares": 13,
+        "impares": 2,
+        "concursos": 0
+      },
+      {
+        "pares": 14,
+        "impares": 1,
+        "concursos": 0
+      },
+      {
+        "pares": 15,
+        "impares": 0,
+        "concursos": 0
+      }
+    ],
+    "media_de_pares_por_concurso": 7.18969555
+  },
+  "somas": {
+    "minima": 133,
+    "maxima": 257,
+    "media": 195.1498829,
+    "mediana": 195,
+    "variancia_populacional": 317.68297357,
+    "histograma": {
+      "133": 1,
+      "141": 2,
+      "143": 1,
+      "144": 1,
+      "146": 1,
+      "147": 2,
+      "148": 3,
+      "149": 2,
+      "150": 7,
+      "151": 2,
+      "152": 1,
+      "153": 5,
+      "154": 4,
+      "155": 9,
+      "156": 9,
+      "157": 9,
+      "158": 9,
+      "159": 9,
+      "160": 12,
+      "161": 20,
+      "162": 21,
+      "163": 16,
+      "164": 23,
+      "165": 19,
+      "166": 28,
+      "167": 20,
+      "168": 27,
+      "169": 24,
+      "170": 34,
+      "171": 31,
+      "172": 48,
+      "173": 47,
+      "174": 37,
+      "175": 55,
+      "176": 41,
+      "177": 47,
+      "178": 48,
+      "179": 65,
+      "180": 59,
+      "181": 65,
+      "182": 61,
+      "183": 76,
+      "184": 85,
+      "185": 75,
+      "186": 85,
+      "187": 82,
+      "188": 75,
+      "189": 87,
+      "190": 75,
+      "191": 79,
+      "192": 104,
+      "193": 73,
+      "194": 69,
+      "195": 88,
+      "196": 89,
+      "197": 69,
+      "198": 72,
+      "199": 94,
+      "200": 54,
+      "201": 76,
+      "202": 64,
+      "203": 87,
+      "204": 72,
+      "205": 60,
+      "206": 65,
+      "207": 62,
+      "208": 83,
+      "209": 64,
+      "210": 50,
+      "211": 47,
+      "212": 89,
+      "213": 59,
+      "214": 50,
+      "215": 48,
+      "216": 43,
+      "217": 47,
+      "218": 44,
+      "219": 38,
+      "220": 38,
+      "221": 29,
+      "222": 38,
+      "223": 25,
+      "224": 24,
+      "225": 21,
+      "226": 24,
+      "227": 21,
+      "228": 19,
+      "229": 9,
+      "230": 13,
+      "231": 10,
+      "232": 6,
+      "233": 8,
+      "234": 9,
+      "235": 7,
+      "236": 8,
+      "237": 3,
+      "238": 1,
+      "239": 6,
+      "240": 4,
+      "241": 3,
+      "242": 2,
+      "243": 3,
+      "244": 1,
+      "245": 3,
+      "246": 1,
+      "247": 1,
+      "249": 1,
+      "257": 1
+    }
+  },
+  "repeticao_entre_concursos_consecutivos": {
+    "transicoes_observadas": 3842,
+    "distribuicao": [
+      {
+        "dezenas_repetidas": 5,
+        "concursos_consecutivos_observados": 1,
+        "proporcao_observada": 0.00026028,
+        "probabilidade_teorica": 0.0009187,
+        "contagem_esperada_teorica": 3.52963387
+      },
+      {
+        "dezenas_repetidas": 6,
+        "concursos_consecutivos_observados": 52,
+        "proporcao_observada": 0.01353462,
+        "probabilidade_teorica": 0.01531162,
+        "contagem_esperada_teorica": 58.82723112
+      },
+      {
+        "dezenas_repetidas": 7,
+        "concursos_consecutivos_observados": 360,
+        "proporcao_observada": 0.0937012,
+        "probabilidade_teorica": 0.08858864,
+        "contagem_esperada_teorica": 340.35755149
+      },
+      {
+        "dezenas_repetidas": 8,
+        "concursos_consecutivos_observados": 940,
+        "proporcao_observada": 0.24466424,
+        "probabilidade_teorica": 0.23623637,
+        "contagem_esperada_teorica": 907.6201373
+      },
+      {
+        "dezenas_repetidas": 9,
+        "concursos_consecutivos_observados": 1249,
+        "proporcao_observada": 0.3250911,
+        "probabilidade_teorica": 0.32154395,
+        "contagem_esperada_teorica": 1235.37185355
+      },
+      {
+        "dezenas_repetidas": 10,
+        "concursos_consecutivos_observados": 845,
+        "proporcao_observada": 0.21993753,
+        "probabilidade_teorica": 0.23151164,
+        "contagem_esperada_teorica": 889.46773455
+      },
+      {
+        "dezenas_repetidas": 11,
+        "concursos_consecutivos_observados": 321,
+        "proporcao_observada": 0.08355023,
+        "probabilidade_teorica": 0.0876938,
+        "contagem_esperada_teorica": 336.91959642
+      },
+      {
+        "dezenas_repetidas": 12,
+        "concursos_consecutivos_observados": 65,
+        "proporcao_observada": 0.01691827,
+        "probabilidade_teorica": 0.01670358,
+        "contagem_esperada_teorica": 64.17516122
+      },
+      {
+        "dezenas_repetidas": 13,
+        "concursos_consecutivos_observados": 8,
+        "proporcao_observada": 0.00208225,
+        "probabilidade_teorica": 0.0014455,
+        "contagem_esperada_teorica": 5.55361972
+      },
+      {
+        "dezenas_repetidas": 14,
+        "concursos_consecutivos_observados": 1,
+        "proporcao_observada": 0.00026028,
+        "probabilidade_teorica": 4.589e-05,
+        "contagem_esperada_teorica": 0.17630539
+      },
+      {
+        "dezenas_repetidas": 15,
+        "concursos_consecutivos_observados": 0,
+        "proporcao_observada": 0.0,
+        "probabilidade_teorica": 3.1e-07,
+        "contagem_esperada_teorica": 0.00117537
+      }
+    ],
+    "media_observada": 8.97371161,
+    "variancia_populacional_observada": 1.49097993,
+    "media_teorica": 9.0,
+    "variancia_teorica": 1.5,
+    "modelo_teorico": "Hypergeom(N=25, K=15, n=15)",
+    "formula": "P(R=k)=C(15,k)C(10,15-k)/C(25,15), para k=5..15"
+  },
+  "atrasos_por_dezena": [
+    {
+      "dezena": 1,
+      "atraso_em_concursos": 3,
+      "ultimo_concurso_observado": 3840
+    },
+    {
+      "dezena": 2,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 3,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 4,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 5,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 6,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 7,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 8,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 9,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 10,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 11,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 12,
+      "atraso_em_concursos": 1,
+      "ultimo_concurso_observado": 3842
+    },
+    {
+      "dezena": 13,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 14,
+      "atraso_em_concursos": 1,
+      "ultimo_concurso_observado": 3842
+    },
+    {
+      "dezena": 15,
+      "atraso_em_concursos": 1,
+      "ultimo_concurso_observado": 3842
+    },
+    {
+      "dezena": 16,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 17,
+      "atraso_em_concursos": 2,
+      "ultimo_concurso_observado": 3841
+    },
+    {
+      "dezena": 18,
+      "atraso_em_concursos": 1,
+      "ultimo_concurso_observado": 3842
+    },
+    {
+      "dezena": 19,
+      "atraso_em_concursos": 4,
+      "ultimo_concurso_observado": 3839
+    },
+    {
+      "dezena": 20,
+      "atraso_em_concursos": 1,
+      "ultimo_concurso_observado": 3842
+    },
+    {
+      "dezena": 21,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 22,
+      "atraso_em_concursos": 2,
+      "ultimo_concurso_observado": 3841
+    },
+    {
+      "dezena": 23,
+      "atraso_em_concursos": 1,
+      "ultimo_concurso_observado": 3842
+    },
+    {
+      "dezena": 24,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    },
+    {
+      "dezena": 25,
+      "atraso_em_concursos": 0,
+      "ultimo_concurso_observado": 3843
+    }
+  ],
+  "interpretacao": "Resumo descritivo do histórico para calibração de filtros, não previsão. Em sorteios independentes, frequências, paridade, somas, repetições e atrasos observados não alteram a probabilidade individual de qualquer volante no próximo concurso."
+}

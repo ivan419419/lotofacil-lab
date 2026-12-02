@@ -108,6 +108,21 @@ def test_atualizacao_adiciona_somente_concurso_confirmado(concursos_reais, tmp_p
     assert ler_historico(path) == concursos_reais[:3]
 
 
+@pytest.mark.parametrize("numero", [3.9, 3.0, True, "2", None])
+def test_resposta_caixa_rejeita_numero_que_nao_seja_inteiro_json(concursos_reais, numero):
+    payload = resposta_caixa(concursos_reais[1])
+    payload["numero"] = numero
+    with pytest.raises(ErroFonte, match="inteiro JSON"):
+        parsear_resposta_caixa(payload, 2)
+
+
+def test_resposta_caixa_rejeita_numero_ausente(concursos_reais):
+    payload = resposta_caixa(concursos_reais[1])
+    del payload["numero"]
+    with pytest.raises(ErroFonte, match="incompleta"):
+        parsear_resposta_caixa(payload, 2)
+
+
 def test_atualizacao_sem_novos_e_idempotente(concursos_reais, tmp_path):
     path = tmp_path / "historico.csv"
     prefixo = concursos_reais[:2]

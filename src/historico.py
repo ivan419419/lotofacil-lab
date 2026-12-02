@@ -229,11 +229,17 @@ def buscar_concurso_caixa(numero: int) -> dict[str, object] | None:
 def parsear_resposta_caixa(payload: dict[str, object], esperado: int) -> Concurso:
     """Valida a resposta individual da Caixa para o número solicitado."""
     try:
-        numero = int(payload["numero"])
+        numero_bruto = payload["numero"]
         data_texto = str(payload["dataApuracao"])
         lista = payload["listaDezenas"]
     except (KeyError, TypeError, ValueError) as exc:
         raise ErroFonte(f"Resposta incompleta da Caixa para o concurso {esperado}.") from exc
+    if type(numero_bruto) is not int:
+        raise ErroFonte(
+            f"Número de concurso inválido na resposta da Caixa para {esperado}: "
+            "era esperado um inteiro JSON."
+        )
+    numero = numero_bruto
     if numero != esperado:
         raise ErroFonte(
             f"A Caixa respondeu concurso {numero} ao solicitar {esperado}; atualização bloqueada."

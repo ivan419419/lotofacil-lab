@@ -1,0 +1,62 @@
+name: Atualização do histórico Lotofácil
+
+on:
+  schedule:
+    # 02:30 UTC = 23:30 em Brasília (UTC-3), após o horário usual dos sorteios.
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lotofacil-historico-diario
+  cancel-in-progress: false
+
+jobs:
+  atualizar-historico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar histórico versionado
+        run: python -m src.historico validar --arquivo data/historico.csv
+      - name: Buscar e verificar concursos novos
+        id: ingest
+        run: python -m src.historico atualizar --arquivo data/historico.csv
+      - name: Gerar resumo descritivo
+        if: steps.ingest.outputs.new_records == 'true'
+        run: >-
+          python -m src.analise_descritiva data/historico.csv
+          --saida data/analise_descritiva.json
+      - name: Persistir somente nova base verificada e resumo
+        if: steps.ingest.outputs.new_records == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/historico.csv data/analise_descritiva.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração versionável após validação."
+            exit 0
+          fi
+          git commit -m "Atualiza histórico Lotofácil verificado"
+          git fetch origin main
+          if ! git diff --quiet HEAD^..origin/main -- data/historico.csv data/analise_descritiva.json src/historico.py src/analise_descritiva.py; then
+            echo "Mudança concorrente em histórico, análise ou código; nenhum dado será sobrescrito."
+            exit 1
+          fi
+          git rebase origin/main
+          python -m src.historico validar --arquivo data/historico.csv
+          python -m src.analise_descritiva data/historico.csv --saida data/analise_descritiva.json
+          git add data/historico.csv data/analise_descritiva.json
+          if ! git diff --cached --quiet; then
+            git commit --amend --no-edit
+          fi
+          git push origin HEAD:main
