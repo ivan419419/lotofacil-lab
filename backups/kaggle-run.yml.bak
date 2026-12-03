@@ -1,0 +1,83 @@
+name: Kaggle batch
+run-name: "Kaggle batch (${{ inputs.request_id }})"
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: "ID técnico da solicitação do webhook"
+        required: false
+        type: string
+        default: "manual"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lotofacil-lab-kaggle-batch
+  cancel-in-progress: false
+
+jobs:
+  submit-notebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Kaggle CLI
+        run: python -m pip install --disable-pip-version-check kaggle six
+
+      - name: Create private Kaggle kernel metadata
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_KERNEL_ID: ${{ vars.KAGGLE_KERNEL_ID }}
+          KAGGLE_DATASET_ID: ${{ vars.KAGGLE_DATASET_ID }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          kernel_id = os.environ.get("KAGGLE_KERNEL_ID", "").strip()
+          dataset_id = os.environ.get("KAGGLE_DATASET_ID", "").strip()
+          api_token = os.environ.get("KAGGLE_API_TOKEN", "").strip()
+          ref_pattern = re.compile(r"^[A-Za-z0-9_-]+/[A-Za-z0-9_-]+$")
+          if not api_token:
+              raise SystemExit("Configure KAGGLE_API_TOKEN in GitHub Actions secrets.")
+          if not ref_pattern.fullmatch(kernel_id):
+              raise SystemExit("Configure KAGGLE_KERNEL_ID as username/kernel-slug.")
+          if dataset_id and not ref_pattern.fullmatch(dataset_id):
+              raise SystemExit("Configure KAGGLE_DATASET_ID as username/dataset-slug.")
+
+          slug = kernel_id.rsplit("/", 1)[1]
+          metadata = {
+              "id": kernel_id,
+              "title": slug.replace("-", " ").title(),
+              "code_file": "lotofacil_backtest.ipynb",
+              "language": "python",
+              "kernel_type": "notebook",
+              "is_private": "true",
+              "enable_gpu": "false",
+              "enable_internet": "true",
+              "dataset_sources": [dataset_id] if dataset_id else [],
+              "competition_sources": [],
+              "kernel_sources": [],
+              "model_sources": [],
+          }
+          Path("notebooks/kaggle-run/kernel-metadata.json").write_text(
+              json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          PY
+
+      - name: Submit notebook to Kaggle (CPU only)
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: kaggle kernels push -p notebooks/kaggle-run
