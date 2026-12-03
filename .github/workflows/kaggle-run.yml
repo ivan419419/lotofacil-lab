@@ -20,7 +20,7 @@ concurrency:
 jobs:
   submit-notebook:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 340
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install Kaggle CLI
-        run: python -m pip install --disable-pip-version-check kaggle six
+        run: python -m pip install --disable-pip-version-check kaggle==2.2.5 six
 
       - name: Create private Kaggle kernel metadata
         env:
@@ -77,7 +77,10 @@ jobs:
           )
           PY
 
-      - name: Submit notebook to Kaggle (CPU only)
+      - name: Run notebook, wait for its version and deliver ZIP
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-        run: kaggle kernels push -p notebooks/kaggle-run
+          KAGGLE_KERNEL_ID: ${{ vars.KAGGLE_KERNEL_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
+        run: python -m src.kaggle_entrega
