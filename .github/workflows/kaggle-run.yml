@@ -53,7 +53,7 @@ jobs:
               raise SystemExit("Configure KAGGLE_API_TOKEN in GitHub Actions secrets.")
           if not ref_pattern.fullmatch(kernel_id):
               raise SystemExit("Configure KAGGLE_KERNEL_ID as username/kernel-slug.")
-          if not ref_pattern.fullmatch(dataset_id):
+          if dataset_id and not ref_pattern.fullmatch(dataset_id):
               raise SystemExit("Configure KAGGLE_DATASET_ID as username/dataset-slug.")
 
           slug = kernel_id.rsplit("/", 1)[1]
@@ -66,7 +66,7 @@ jobs:
               "is_private": "true",
               "enable_gpu": "false",
               "enable_internet": "true",
-              "dataset_sources": [dataset_id],
+              "dataset_sources": [dataset_id] if dataset_id else [],
               "competition_sources": [],
               "kernel_sources": [],
               "model_sources": [],
